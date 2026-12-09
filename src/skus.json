@@ -4,22 +4,6 @@
   "t": "Inverter Clase A · 12.000 BTU 220V · negro — SKU 2346286",
   "p": [
    [
-    "<p class=\"nebula-step-figure\">{{DATO_ANCHO_INTERIOR}}<small class=\"nebula-step-unit\">cm de ancho</small></p>\n",
-    ""
-   ],
-   [
-    "<h4 class=\"nebula-step-title\">Mide el espacio</h4>",
-    "<h4 class=\"nebula-step-title\">Mide el espacio</h4>\n<p class=\"nebula-step-text\">Confirma que haya espacio libre en la pared para la unidad interior y afuera para la exterior.</p>"
-   ],
-   [
-    "Interior · {{DATO_MEDIDAS_INTERIOR}}",
-    "Unidad interior"
-   ],
-   [
-    "Exterior · {{DATO_MEDIDAS_EXTERIOR}}",
-    "Unidad exterior"
-   ],
-   [
     "<div class=\"nebula-spec-row\"><dt class=\"nebula-spec-label\">Unidad interior</dt><dd class=\"nebula-spec-value\">{{DATO_MEDIDAS_INTERIOR}}</dd></div>\n",
     ""
    ],
@@ -387,18 +371,6 @@
    [
     "<span class=\"nebula-hud-label\">Eficiencia</span><b class=\"nebula-hud-value\">{{DATO_EFICIENCIA}}</b>",
     "<span class=\"nebula-hud-label\">Ideal para</span><b class=\"nebula-hud-value\">12 a 18 m²</b>"
-   ],
-   [
-    "<p class=\"nebula-step-figure\">{{DATO_ANCHO_INTERIOR}}<small class=\"nebula-step-unit\">cm de ancho</small></p>\n<h4 class=\"nebula-step-title\">Mide el espacio</h4>",
-    "<p class=\"nebula-step-figure\">Ducto<small class=\"nebula-step-unit\">a la ventana</small></p>\n<h4 class=\"nebula-step-title\">Ubica una ventana</h4>\n<p class=\"nebula-step-text\">El ducto saca el aire caliente por una ventana corrediza o batiente cercana.</p>"
-   ],
-   [
-    "<img class=\"nebula-unit-image\" src=\"{{IMG_PRODUCTO}}\" alt=\"Unidad interior\"><figcaption class=\"nebula-unit-caption\">Interior · {{DATO_MEDIDAS_INTERIOR}}</figcaption>",
-    "<img class=\"nebula-unit-image\" src=\"{{IMG_PRODUCTO}}\" alt=\"Aire portátil Olimpo\"><figcaption class=\"nebula-unit-caption\">Portátil · con ruedas</figcaption>"
-   ],
-   [
-    "<figure class=\"nebula-unit nebula-unit-small\"><img class=\"nebula-unit-image\" src=\"{{IMG_EXTERIOR}}\" alt=\"Unidad exterior\"><figcaption class=\"nebula-unit-caption\">Exterior · {{DATO_MEDIDAS_EXTERIOR}}</figcaption></figure>\n",
-    ""
    ],
    [
     "<dd class=\"nebula-spec-value\">{{DATO_BTU}} BTU · {{DATO_CAPACIDAD_W}}</dd>",
