@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Olimpo · Contenido enriquecido · 17 referencias (vista previa)</title>
+<style>
+.pv-bar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 14px;padding:12px 16px;background:#f1f1f4;border-bottom:1px solid #e2e2e8;font:14px/1.4 system-ui,-apple-system,sans-serif;color:#444}
+.pv-bar b{font-weight:600;color:#222}
+.pv-select{font:inherit;padding:8px 12px;border:1px solid #c9c9d4;border-radius:8px;background:#fff;color:#222;max-width:100%}
+.pv-nav{font:inherit;padding:8px 12px;border:1px solid #c9c9d4;border-radius:8px;background:#fff;cursor:pointer}
+.pv-note{width:100%;text-align:center;font-size:12px;color:#777}
+.pv-page{max-width:1140px;margin:0 auto;padding:24px 16px;background:#fff}
+</style>
+</head>
+<body style="margin:0;background:#f1f1f4">
+<div class="pv-bar"><b>Olimpo · Contenido enriquecido</b><span>Referencia:</span><button class="pv-nav" id="pv-prev" aria-label="Anterior">&larr;</button><select class="pv-select" id="pv-sel"><optgroup label="Inverter Clase A"><option value="2346286">Inverter Clase A · 12.000 BTU 220V · negro — SKU 2346286</option><option value="2346288">Inverter Clase A · 18.000 BTU 220V · negro — SKU 2346288</option><option value="2346292">Inverter Clase A · 12.000 BTU 220V · blanco — SKU 2346292</option><option value="2346293">Inverter Clase A · 18.000 BTU 220V · blanco — SKU 2346293</option><option value="2346294">Inverter Clase A · 24.000 BTU 220V · blanco — SKU 2346294</option></optgroup><optgroup label="Inverter Clase D"><option value="2346287">Inverter Clase D · 9.000 BTU 110V — SKU 2346287</option><option value="2346289">Inverter Clase D · 9.000 BTU 220V — SKU 2346289</option><option value="2346290">Inverter Clase D · 12.000 BTU 110V — SKU 2346290</option><option value="2346291">Inverter Clase D · 12.000 BTU 220V — SKU 2346291</option><option value="2346295">Inverter Clase D · 18.000 BTU 220V — SKU 2346295</option><option value="2346297">Inverter Clase D · 24.000 BTU 220V — SKU 2346297</option></optgroup><optgroup label="Convencional Clase D"><option value="2346300">Convencional · 9.000 BTU 110V — SKU 2346300</option><option value="2346298">Convencional · 12.000 BTU 110V — SKU 2346298</option><option value="2346301">Convencional · 12.000 BTU 220V — SKU 2346301</option><option value="2346302">Convencional · 18.000 BTU 220V — SKU 2346302</option><option value="2346299">Convencional · 24.000 BTU 220V — SKU 2346299</option></optgroup><optgroup label="Portátil"><option value="2345128">Portátil · 12.000 BTU 110V — SKU 2345128</option></optgroup></select><button class="pv-nav" id="pv-next" aria-label="Siguiente">&rarr;</button><span class="pv-note">Vista previa de la propuesta para aprobación · 17 referencias</span></div>
+<div class="pv-page"><div class="vtex-store-components-3-x-productDescriptionText"><div id="nebula-olimpo-root"></div></div></div>
+<script>
+(function(){
+var BB='https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/';
+var Z="@@Z@@";
+var sel=document.getElementById('pv-sel'),root=document.getElementById('nebula-olimpo-root'),D=null;
+function build(s){var d=D.skus[s],t=D.tpl,i;for(i=0;i<d.p.length;i++){t=t.split(d.p[i][0]).join(d.p[i][1]);}var b=D.base[d.l];return t.replace(/\{\{([A-Z0-9_]+)\}\}/g,function(m,k){return (k in d.v)?d.v[k]:b[k];});}
+function show(s){if(!D.skus[s])s=sel.options[0].value;sel.value=s;root.innerHTML=build(s);if(location.hash.slice(1)!==s)history.replaceState(null,'','#'+s);window.scrollTo(0,0);}
+function step(n){var i=sel.selectedIndex+n;if(i<0)i=sel.options.length-1;if(i>=sel.options.length)i=0;show(sel.options[i].value);}
+if(!window.DecompressionStream){root.innerHTML='<p style="font:16px system-ui;padding:40px;text-align:center">Abre este enlace en una versión reciente de Chrome, Safari o Edge.</p>';return;}
+var bin=Uint8Array.from(atob(Z),function(c){return c.charCodeAt(0);});
+new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).text().then(function(txt){
+D=JSON.parse(txt.split('@B@').join(BB)); window.D=D;
+var st=document.createElement('style');st.textContent=D.css;document.head.appendChild(st);
+sel.addEventListener('change',function(){show(sel.value);});
+document.getElementById('pv-prev').addEventListener('click',function(){step(-1);});
+document.getElementById('pv-next').addEventListener('click',function(){step(1);});
+window.addEventListener('hashchange',function(){show(location.hash.slice(1));});
+show(location.hash.slice(1));
+});
+})();
+</script>
+</body>
+</html>
