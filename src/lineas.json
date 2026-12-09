@@ -118,7 +118,9 @@
   "DATO_FRECUENCIA": "60 Hz",
   "MOMENTO_1_FUNCION_2_TECLA": "TURBO",
   "CONTROL_4_TEXTO": "Confirma tus ajustes personalizados",
-  "HERO_ETIQUETA_1": "IA: ahorra hasta 40%"
+  "HERO_ETIQUETA_1": "IA: ahorra hasta 40%",
+  "SELLO_ETIQUETA": "Clase",
+  "SELLO_VALOR": "A"
  },
  "D": {
   "MOMENTO_3_TITULO": "Cuidado preventivo del equipo",

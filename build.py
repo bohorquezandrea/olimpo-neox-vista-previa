@@ -33,8 +33,14 @@ def llenar(tpl, valores):
 
 
 def bloques_por_linea(base):
-    """Marcadores calculados por línea (se amplía en las correcciones)."""
-    return base
+    """Marcadores que se arman con bloques según la línea."""
+    out = {}
+    for linea, b in base.items():
+        b = dict(b)
+        # Sello redondo sobre el producto en el hero (solo líneas con SELLO_VALOR, p. ej. Clase A)
+        b["HERO_SELLO"] = llenar(bloque("sello-hero.html"), b) if b.get("SELLO_VALOR") else ""
+        out[linea] = b
+    return out
 
 
 def armar_datos():
