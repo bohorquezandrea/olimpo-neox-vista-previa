@@ -2,16 +2,7 @@
  "2346286": {
   "l": "A",
   "t": "Inverter Clase A · 12.000 BTU 220V · negro — SKU 2346286",
-  "p": [
-   [
-    "<div class=\"nebula-spec-row\"><dt class=\"nebula-spec-label\">Unidad interior</dt><dd class=\"nebula-spec-value\">{{DATO_MEDIDAS_INTERIOR}}</dd></div>\n",
-    ""
-   ],
-   [
-    "<div class=\"nebula-spec-row\"><dt class=\"nebula-spec-label\">Unidad exterior</dt><dd class=\"nebula-spec-value\">{{DATO_MEDIDAS_EXTERIOR}}</dd></div>\n",
-    ""
-   ]
-  ],
+  "p": [],
   "v": {
    "IMG_AMBIENTE_1": "@B@1551458b-53d1-4250-acfd-27b5124d7166___8fbd553ee282bd6ed58688bbfe828401.webp",
    "DATO_MODELO": "OLACI12-220MIA26",
@@ -406,14 +397,6 @@
    ],
    [
     "<div class=\"nebula-spec-row\"><dt class=\"nebula-spec-label\">Filtros</dt><dd class=\"nebula-spec-value\">{{DATO_FILTROS}}</dd></div>\n",
-    ""
-   ],
-   [
-    "<div class=\"nebula-spec-row\"><dt class=\"nebula-spec-label\">Unidad interior</dt><dd class=\"nebula-spec-value\">{{DATO_MEDIDAS_INTERIOR}}</dd></div>\n",
-    ""
-   ],
-   [
-    "<div class=\"nebula-spec-row\"><dt class=\"nebula-spec-label\">Unidad exterior</dt><dd class=\"nebula-spec-value\">{{DATO_MEDIDAS_EXTERIOR}}</dd></div>\n",
     ""
    ]
   ],

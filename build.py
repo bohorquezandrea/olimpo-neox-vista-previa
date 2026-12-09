@@ -40,6 +40,9 @@ def bloques_por_linea(base):
         b = dict(b)
         # Sello redondo sobre el producto en el hero (solo líneas con SELLO_VALOR, p. ej. Clase A)
         b["HERO_SELLO"] = llenar(bloque("sello-hero.html"), b) if b.get("SELLO_VALOR") else ""
+        # «Lo que recibes»: lista por línea (sin unidad interior / exterior)
+        b["ANTES_INCLUYE_LISTA"] = "".join(llenar(bloque("incluye-item.html"), {"ITEM": html.escape(x, quote=False)})
+                                           for x in b.pop("ANTES_INCLUYE", []))
         out[linea] = b
     return out
 

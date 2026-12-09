@@ -11,7 +11,6 @@
   "CONTROL_6_TITULO": "Temporizador / ECO",
   "CONTROL_1_TECLA": "MODE",
   "FAQ_5_RESPUESTA": "3 años de garantía, con el respaldo exclusivo de Olímpica.",
-  "DATO_PIEZAS": "3",
   "FOTO_2_TEXTO": "Tu confort, a un toque del celular",
   "FOTO_3_TEXTO": "Silencio y frescura inteligente",
   "FOTO_1_TITULO": "Sala moderna",
@@ -20,7 +19,6 @@
   "FAQ_2_PREGUNTA": "¿Y si hay bajones de luz o vivo cerca al mar?",
   "CONTROL_1_TITULO": "Modo",
   "DATO_REFRIGERANTE": "R32",
-  "ANTES_INCLUYE_3": "Control remoto",
   "CONTROL_5_TITULO": "Temperatura (+/-)",
   "IMG_EXTERIOR": "@B@05762a44-4add-4135-b1d5-10b2b1cdc65a___b619b8ace7cf05cf482db876436700d7.webp",
   "FAQ_1_RESPUESTA": "Gracias a su compresor Inverter de alta eficiencia y a su inteligencia artificial, que aprende tus patrones de uso, reduce el consumo de energía hasta en un 40% frente a sistemas tradicionales.",
@@ -45,17 +43,18 @@
   "FOTO_3_TITULO": "Tu habitación",
   "DATO_FILTROS": "2",
   "FAQ_2_RESPUESTA": "Está diseñado para eso: soporta variaciones de voltaje entre 150V y 264V, su tarjeta Ultra-UV es 4 veces más resistente a la humedad y el salitre, y su tubería es 100% de cobre libre de oxígeno.",
-  "ANTES_INCLUYE_1": "Unidad interior",
   "DATO_GARANTIA": "3 años",
   "CONTROL_6_TECLA": "TIMER",
   "FAQ_1_PREGUNTA": "¿Cuánto ahorro realmente con la Clase A?",
-  "ANTES_INCLUYE_2": "Unidad exterior",
   "DATO_VOLTAJE": "220V",
   "DATO_FRECUENCIA": "60 Hz",
   "CONTROL_4_TEXTO": "Confirma tus ajustes personalizados",
   "HERO_ETIQUETA_1": "IA: ahorra hasta 40%",
   "SELLO_ETIQUETA": "Clase",
-  "SELLO_VALOR": "A"
+  "SELLO_VALOR": "A",
+  "ANTES_INCLUYE": [
+   "Control remoto"
+  ]
  },
  "D": {
   "HERO_ETIQUETA_3": "Garantía de 3 años",
@@ -70,7 +69,6 @@
   "IMG_AMBIENTE_3": "@B@faa220da-b60a-49f8-a756-b0a7be2f3810___c645b641e53546d465bb736964cc6ca1.webp",
   "CONTROL_1_TECLA": "MODE",
   "FAQ_5_RESPUESTA": "3 años de garantía, con respaldo directo en tiendas Olímpica.",
-  "DATO_PIEZAS": "3",
   "FOTO_2_TEXTO": "Frescura constante, sin altibajos",
   "FOTO_3_TEXTO": "Diseño moderno, fácil de instalar",
   "FOTO_1_TITULO": "Sala familiar",
@@ -79,7 +77,6 @@
   "CONTROL_1_TITULO": "Modo",
   "DATO_REFRIGERANTE": "R32",
   "FAQ_4_RESPUESTA": "Sí. Tiene tubería de cobre libre de oxígeno y tarjeta electrónica con recubrimiento Ultra-UV que retrasa la corrosión.",
-  "ANTES_INCLUYE_3": "Control remoto",
   "CONTROL_5_TITULO": "Temporizador",
   "IMG_EXTERIOR": "@B@60fd299d-75ca-411b-be6b-894cd9135b29___6a7a61f956bd27724ef5c331415c0f7a.webp",
   "FAQ_1_RESPUESTA": "Ambas tienen tecnología Inverter, control por App, autolimpieza y protección eléctrica. La Clase A ofrece la máxima eficiencia y funciona a 220V; la Clase D da el confort Inverter a un precio más accesible, con opciones a 110V y 220V.",
@@ -105,14 +102,15 @@
   "FAQ_5_PREGUNTA": "¿Qué garantía tiene?",
   "FOTO_3_TITULO": "Tu primer hogar",
   "DATO_FILTROS": "2",
-  "ANTES_INCLUYE_1": "Unidad interior",
   "DATO_GARANTIA": "3 años",
   "CONTROL_6_TECLA": "FAN",
   "FAQ_1_PREGUNTA": "¿Qué diferencia hay entre Inverter Clase A y Clase D?",
-  "ANTES_INCLUYE_2": "Unidad exterior",
   "DATO_FRECUENCIA": "60 Hz",
   "CONTROL_4_TEXTO": "Reparte el aire por toda la habitación",
-  "HERO_ETIQUETA_1": "Tecnología Inverter"
+  "HERO_ETIQUETA_1": "Tecnología Inverter",
+  "ANTES_INCLUYE": [
+   "Control remoto"
+  ]
  },
  "CONV": {
   "CONTROL_4_TITULO": "Oscilación",
@@ -127,7 +125,6 @@
   "IMG_AMBIENTE_3": "@B@faa220da-b60a-49f8-a756-b0a7be2f3810___c645b641e53546d465bb736964cc6ca1.webp",
   "CONTROL_1_TECLA": "MODE",
   "FAQ_5_RESPUESTA": "1 año de garantía Olimpo, con respaldo en tiendas Olímpica.",
-  "DATO_PIEZAS": "3",
   "FOTO_2_TEXTO": "Diseño limpio y moderno en tu pared",
   "FOTO_3_TEXTO": "Noches frescas, sin pasar calor",
   "FOTO_1_TITULO": "En la sala",
@@ -136,11 +133,10 @@
   "FAQ_2_PREGUNTA": "¿Funciona con corriente normal de 110V?",
   "CONTROL_1_TITULO": "Modo",
   "DATO_REFRIGERANTE": "R32",
-  "FAQ_4_RESPUESTA": "Limpia los 2 filtros de aire de la unidad interior cada 15 a 30 días, según el uso, y programa un mantenimiento técnico preventivo cada 6 meses.",
-  "ANTES_INCLUYE_3": "Control remoto",
+  "FAQ_4_RESPUESTA": "Limpia los 2 filtros de aire del equipo cada 15 a 30 días, según el uso, y programa un mantenimiento técnico preventivo cada 6 meses.",
   "CONTROL_5_TITULO": "Temporizador",
   "IMG_EXTERIOR": "@B@f1453784-0cc7-4725-83ac-996ca717ccdd___18b822148ecc288d054a4968302e6314.webp",
-  "FAQ_1_RESPUESTA": "Sí. Es un equipo tipo split, con unidad interior y exterior, así que debe instalarlo un técnico especializado para asegurar su correcto funcionamiento y conservar la garantía.",
+  "FAQ_1_RESPUESTA": "Sí. Es un equipo tipo split, así que debe instalarlo un técnico especializado para asegurar su correcto funcionamiento y conservar la garantía.",
   "DATO_CLASE_ENERGETICA": "D",
   "IMG_AMBIENTE_2": "@B@378246e3-aac3-4368-98bb-12f09ec0bd66___430641cfc48eb3b3e005e56c23395519.webp",
   "FOTO_2_TITULO": "En el estudio",
@@ -163,14 +159,15 @@
   "FAQ_5_PREGUNTA": "¿Qué garantía tiene?",
   "FOTO_3_TITULO": "Habitación principal",
   "DATO_FILTROS": "2",
-  "ANTES_INCLUYE_1": "Unidad interior",
   "DATO_GARANTIA": "1 año",
   "CONTROL_6_TECLA": "LED",
   "FAQ_1_PREGUNTA": "¿Requiere instalación profesional?",
-  "ANTES_INCLUYE_2": "Unidad exterior",
   "DATO_FRECUENCIA": "60 Hz",
   "CONTROL_4_TEXTO": "Mueve la rejilla y reparte el aire",
-  "HERO_ETIQUETA_1": "Enfriamiento potente"
+  "HERO_ETIQUETA_1": "Enfriamiento potente",
+  "ANTES_INCLUYE": [
+   "Control remoto"
+  ]
  },
  "PORT": {
   "HERO_ETIQUETA_3": "Fácil de mover",
@@ -187,7 +184,6 @@
   "IMG_AMBIENTE_3": "@B@a4b8a746-cefa-468d-bfec-fb8d8b99571a___996e425a318239924833eaa01d05c285.webp",
   "CONTROL_1_TECLA": "POWER",
   "FAQ_5_RESPUESTA": "1 año de garantía Olimpo, con respaldo en tiendas Olímpica.",
-  "DATO_PIEZAS": "5",
   "FOTO_2_TEXTO": "Muévelo a tu cuarto antes de dormir",
   "FOTO_3_TEXTO": "Conéctalo a 110V y trabaja fresco",
   "FOTO_1_TITULO": "Sala en arriendo",
@@ -196,7 +192,6 @@
   "CONTROL_1_TITULO": "Encendido",
   "DATO_REFRIGERANTE": "R32",
   "FAQ_4_RESPUESTA": "Como el compresor va dentro de la misma unidad (y no afuera de la casa), suena parecido a un ventilador potente o a un aire de ventana: cómodo para el uso diario.",
-  "ANTES_INCLUYE_3": "Control remoto",
   "CONTROL_5_TITULO": "Temporizador",
   "DATO_BTU": "12.000",
   "FAQ_1_RESPUESTA": "No. Lo instalas tú mismo en pocos minutos: conecta el ducto al adaptador de ventana incluido y enchúfalo a 110V. Ese tubo grueso de atrás saca el aire caliente para que el cuarto realmente se enfríe.",
@@ -223,14 +218,17 @@
   "FAQ_5_PREGUNTA": "¿Qué garantía tiene?",
   "FOTO_3_TITULO": "Oficina en casa",
   "FAQ_2_RESPUESTA": "En modo frío normal, el equipo evapora gran parte de la humedad por el ducto de aire caliente. En ambientes muy húmedos o en modo deshumidificador, usa la manguera de drenaje continuo o el tapón inferior.",
-  "ANTES_INCLUYE_1": "Unidad con ruedas",
   "DATO_GARANTIA": "1 año",
   "CONTROL_6_TECLA": "SLEEP",
   "FAQ_1_PREGUNTA": "¿Necesito un técnico para instalarlo?",
-  "ANTES_INCLUYE_2": "Ducto + kit de ventana",
   "DATO_VOLTAJE": "110V",
   "DATO_FRECUENCIA": "60 Hz",
   "CONTROL_4_TEXTO": "Velocidad baja, media o alta",
-  "HERO_ETIQUETA_1": "Sin perforar paredes"
+  "HERO_ETIQUETA_1": "Sin perforar paredes",
+  "ANTES_INCLUYE": [
+   "Unidad con ruedas",
+   "Ducto + kit de ventana",
+   "Control remoto"
+  ]
  }
 }
