@@ -268,16 +268,8 @@
   "t": "Convencional Clase D · 9.000 BTU 110V — SKU 2346300",
   "p": [
    [
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la factura.</span>",
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la durabilidad.</span>"
-   ],
-   [
     "<dd class=\"nebula-spec-value\">{{DATO_BTU}} BTU · {{DATO_CAPACIDAD_W}}</dd>",
     "<dd class=\"nebula-spec-value\">{{DATO_BTU}} BTU</dd>"
-   ],
-   [
-    "<dd class=\"nebula-bill-stat-value\">{{DATO_CAPACIDAD_W}}</dd>",
-    "<dd class=\"nebula-bill-stat-value\">{{DATO_BTU}} BTU</dd>"
    ]
   ],
   "v": {
@@ -299,12 +291,7 @@
  "2346298": {
   "l": "CONV",
   "t": "Convencional Clase D · 12.000 BTU 110V — SKU 2346298",
-  "p": [
-   [
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la factura.</span>",
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la durabilidad.</span>"
-   ]
-  ],
+  "p": [],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 110V",
    "DATO_MEDIDAS_EXTERIOR": "72,0 × 27,0 × 49,5 cm",
@@ -325,12 +312,7 @@
  "2346301": {
   "l": "CONV",
   "t": "Convencional Clase D · 12.000 BTU 220V — SKU 2346301",
-  "p": [
-   [
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la factura.</span>",
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la durabilidad.</span>"
-   ]
-  ],
+  "p": [],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 220V",
    "DATO_MEDIDAS_EXTERIOR": "72,0 × 27,0 × 49,5 cm",
@@ -351,12 +333,7 @@
  "2346302": {
   "l": "CONV",
   "t": "Convencional Clase D · 18.000 BTU 220V — SKU 2346302",
-  "p": [
-   [
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la factura.</span>",
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la durabilidad.</span>"
-   ]
-  ],
+  "p": [],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 220V",
    "DATO_MEDIDAS_EXTERIOR": "76,5 × 30,3 × 55,5 cm",
@@ -377,12 +354,7 @@
  "2346299": {
   "l": "CONV",
   "t": "Convencional Clase D · 24.000 BTU 220V — SKU 2346299",
-  "p": [
-   [
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la factura.</span>",
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la durabilidad.</span>"
-   ]
-  ],
+  "p": [],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 220V",
    "DATO_MEDIDAS_EXTERIOR": "89,0 × 34,2 × 67,3 cm",
@@ -409,44 +381,12 @@
     "<p class=\"nebula-section-text\">Un equipo compacto que llevas de un cuarto a otro.</p>"
    ],
    [
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la factura.</span>",
-    "La diferencia que notas en el confort <span class=\"nebula-accent-text\">y en la instalación.</span>"
-   ],
-   [
     "<div class=\"nebula-olimpo\">",
     "<div class=\"nebula-olimpo nebula-olimpo-portatil\">"
    ],
    [
     "<span class=\"nebula-hud-label\">Eficiencia</span><b class=\"nebula-hud-value\">{{DATO_EFICIENCIA}}</b>",
     "<span class=\"nebula-hud-label\">Ideal para</span><b class=\"nebula-hud-value\">12 a 18 m²</b>"
-   ],
-   [
-    "<p class=\"nebula-eyebrow\">Consumo de etiqueta</p>",
-    "<p class=\"nebula-eyebrow\">Espacio recomendado</p>"
-   ],
-   [
-    "<p class=\"nebula-bill-figure\">{{DATO_CONSUMO_KWH_MES}}<small class=\"nebula-bill-unit\">kWh/mes</small></p>",
-    "<p class=\"nebula-bill-figure\">12–18<small class=\"nebula-bill-unit\">m²</small></p>"
-   ],
-   [
-    "<p class=\"nebula-bill-text\">Con {{DATO_HORAS_USO_MES}} horas de uso al mes, según la etiqueta de energía del equipo.</p>",
-    "<p class=\"nebula-bill-text\">Ideal para habitaciones, estudios o salas de ese tamaño, gracias a sus 12.000 BTU.</p>"
-   ],
-   [
-    "<b class=\"nebula-bill-strong\">Calcula tu gasto:</b> multiplica {{DATO_CONSUMO_KWH_MES}} por el valor del kWh que aparece en tu factura de energía.",
-    "<b class=\"nebula-bill-strong\">Sin técnico:</b> conecta el ducto al kit de ventana y enchúfalo a una toma de 110V."
-   ],
-   [
-    "<dt class=\"nebula-bill-stat-label\">Eficiencia</dt><dd class=\"nebula-bill-stat-value\">{{DATO_EFICIENCIA}}</dd>",
-    "<dt class=\"nebula-bill-stat-label\">Modos</dt><dd class=\"nebula-bill-stat-value\">Frío, seco y ventilador</dd>"
-   ],
-   [
-    "<dt class=\"nebula-bill-stat-label\">Capacidad de frío</dt><dd class=\"nebula-bill-stat-value\">{{DATO_CAPACIDAD_W}}</dd>",
-    "<dt class=\"nebula-bill-stat-label\">Capacidad de frío</dt><dd class=\"nebula-bill-stat-value\">{{DATO_BTU}} BTU</dd>"
-   ],
-   [
-    "<dt class=\"nebula-bill-stat-label\">Rango de operación</dt><dd class=\"nebula-bill-stat-value\">{{DATO_RANGO_OPERACION}}</dd>",
-    "<dt class=\"nebula-bill-stat-label\">Refrigerante</dt><dd class=\"nebula-bill-stat-value\">{{DATO_REFRIGERANTE}}</dd>"
    ],
    [
     "<p class=\"nebula-step-figure\">{{DATO_ANCHO_INTERIOR}}<small class=\"nebula-step-unit\">cm de ancho</small></p>\n<h4 class=\"nebula-step-title\">Mide el espacio</h4>",
