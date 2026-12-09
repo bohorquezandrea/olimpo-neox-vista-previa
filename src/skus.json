@@ -23,10 +23,8 @@
   "t": "Inverter Clase A · 18.000 BTU 220V · negro — SKU 2346288",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "89,0 × 34,2 × 67,3 cm",
    "IMG_AMBIENTE_1": "@B@1551458b-53d1-4250-acfd-27b5124d7166___8fbd553ee282bd6ed58688bbfe828401.webp",
    "DATO_MODELO": "OLACI18-220MIA26",
-   "DATO_ANCHO_INTERIOR": "97,1",
    "DATO_CAPACIDAD_W": "5.275 W",
    "IMG_AMBIENTE_3": "@B@8686e7fe-04b0-4ea9-881d-ea230b0a5c70___b948701452c202ae719132e47992fdf0.webp",
    "FAQ_4_RESPUESTA": "Este modelo es de 18.000 BTU. La línea viene en 12.000, 18.000 y 24.000 BTU, todos a 220V: los de 12.000 y 18.000 BTU en blanco o negro espejo, y el de 24.000 BTU en blanco.",
@@ -36,8 +34,7 @@
    "DATO_EFICIENCIA": "3,85 W/W",
    "DATO_NOMBRE_CORTO": "NEOX Inverter 18.000 BTU · 220V",
    "IMG_PRODUCTO": "@B@8f2b8150-a66c-429a-a217-3cf0a16ad124___688926fe7fef44853f1f7d091c81e5e4.webp",
-   "DATO_CONSUMO_KWH_MES": "181,0",
-   "DATO_MEDIDAS_INTERIOR": "97,1 × 22,8 × 32,1 cm"
+   "DATO_CONSUMO_KWH_MES": "181,0"
   }
  },
  "2346292": {
@@ -45,10 +42,8 @@
   "t": "Inverter Clase A · 12.000 BTU 220V · blanco — SKU 2346292",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "72,0 × 27,0 × 49,5 cm",
    "IMG_AMBIENTE_1": "@B@523b8eb4-d9c0-419f-a433-8a3a66318363___eced0feadca414e17af55458c16e60ea.webp",
    "DATO_MODELO": "OLACI12-220MIA27",
-   "DATO_ANCHO_INTERIOR": "81,3",
    "DATO_CAPACIDAD_W": "3.517 W",
    "IMG_AMBIENTE_3": "@B@faa220da-b60a-49f8-a756-b0a7be2f3810___c645b641e53546d465bb736964cc6ca1.webp",
    "FAQ_4_RESPUESTA": "Este modelo es de 12.000 BTU. La línea viene en 12.000, 18.000 y 24.000 BTU, todos a 220V: los de 12.000 y 18.000 BTU en blanco o negro espejo, y el de 24.000 BTU en blanco.",
@@ -58,8 +53,7 @@
    "DATO_EFICIENCIA": "3,77 W/W",
    "DATO_NOMBRE_CORTO": "NEOX Inverter 12.000 BTU · 220V",
    "IMG_PRODUCTO": "@B@8f5113d9-d530-42d2-8f89-ea98b44d2370___6eb84d3e1c65c8c8b4d86ddc7565c69d.webp",
-   "DATO_CONSUMO_KWH_MES": "124,0",
-   "DATO_MEDIDAS_INTERIOR": "81,3 × 20,1 × 28,9 cm"
+   "DATO_CONSUMO_KWH_MES": "124,0"
   }
  },
  "2346293": {
@@ -67,10 +61,8 @@
   "t": "Inverter Clase A · 18.000 BTU 220V · blanco — SKU 2346293",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "80,5 × 33,0 × 55,4 cm",
    "IMG_AMBIENTE_1": "@B@523b8eb4-d9c0-419f-a433-8a3a66318363___eced0feadca414e17af55458c16e60ea.webp",
    "DATO_MODELO": "OLACI18-220MIA27",
-   "DATO_ANCHO_INTERIOR": "97,5",
    "DATO_CAPACIDAD_W": "5.414 W",
    "IMG_AMBIENTE_3": "@B@faa220da-b60a-49f8-a756-b0a7be2f3810___c645b641e53546d465bb736964cc6ca1.webp",
    "FAQ_4_RESPUESTA": "Este modelo es de 18.000 BTU. La línea viene en 12.000, 18.000 y 24.000 BTU, todos a 220V: los de 12.000 y 18.000 BTU en blanco o negro espejo, y el de 24.000 BTU en blanco.",
@@ -80,8 +72,7 @@
    "DATO_EFICIENCIA": "3,77 W/W",
    "DATO_NOMBRE_CORTO": "NEOX Inverter 18.000 BTU · 220V",
    "IMG_PRODUCTO": "@B@8f5113d9-d530-42d2-8f89-ea98b44d2370___6eb84d3e1c65c8c8b4d86ddc7565c69d.webp",
-   "DATO_CONSUMO_KWH_MES": "190,0",
-   "DATO_MEDIDAS_INTERIOR": "97,5 × 21,8 × 30,8 cm"
+   "DATO_CONSUMO_KWH_MES": "190,0"
   }
  },
  "2346294": {
@@ -89,10 +80,8 @@
   "t": "Inverter Clase A · 24.000 BTU 220V · blanco — SKU 2346294",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "89,0 × 34,2 × 67,3 cm",
    "IMG_AMBIENTE_1": "@B@523b8eb4-d9c0-419f-a433-8a3a66318363___eced0feadca414e17af55458c16e60ea.webp",
    "DATO_MODELO": "OLACI24-220MIA27",
-   "DATO_ANCHO_INTERIOR": "105,9",
    "DATO_CAPACIDAD_W": "6.448 W",
    "IMG_AMBIENTE_3": "@B@faa220da-b60a-49f8-a756-b0a7be2f3810___c645b641e53546d465bb736964cc6ca1.webp",
    "FAQ_4_RESPUESTA": "Este modelo es de 24.000 BTU. La línea viene en 12.000, 18.000 y 24.000 BTU, todos a 220V: los de 12.000 y 18.000 BTU en blanco o negro espejo, y el de 24.000 BTU en blanco.",
@@ -102,8 +91,7 @@
    "DATO_EFICIENCIA": "3,77 W/W",
    "DATO_NOMBRE_CORTO": "NEOX Inverter 24.000 BTU · 220V",
    "IMG_PRODUCTO": "@B@8f5113d9-d530-42d2-8f89-ea98b44d2370___6eb84d3e1c65c8c8b4d86ddc7565c69d.webp",
-   "DATO_CONSUMO_KWH_MES": "226,0",
-   "DATO_MEDIDAS_INTERIOR": "105,9 × 23,0 × 32,8 cm"
+   "DATO_CONSUMO_KWH_MES": "226,0"
   }
  },
  "2346287": {
@@ -111,11 +99,8 @@
   "t": "Inverter Clase D · 9.000 BTU 110V — SKU 2346287",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "66,8 × 25,2 × 46,9 cm",
    "HERO_ETIQUETA_2": "Funciona a 110V",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 110V. Verifica el voltaje de tu toma antes de comprar; la línea también tiene versiones a 220V.",
    "DATO_MODELO": "OLACI09-110MID26",
-   "DATO_ANCHO_INTERIOR": "81,3",
    "DATO_CAPACIDAD_W": "2.931 W",
    "FAQ_2_PREGUNTA": "¿Tengo que cambiar mi instalación a 220V?",
    "DATO_BTU": "9.000",
@@ -124,7 +109,6 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 9.000 BTU · 110V",
    "DATO_CONSUMO_KWH_MES": "129,0",
    "FAQ_2_RESPUESTA": "No. Este modelo funciona a 110V. En la línea Clase D, las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_MEDIDAS_INTERIOR": "81,3 × 20,1 × 28,9 cm",
    "DATO_VOLTAJE": "110V"
   }
  },
@@ -133,11 +117,8 @@
   "t": "Inverter Clase D · 9.000 BTU 220V — SKU 2346289",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "72,0 × 27,0 × 49,5 cm",
    "HERO_ETIQUETA_2": "Funciona a 220V",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 220V. Verifica el voltaje de tu toma antes de comprar; la línea también tiene versiones a 110V de 9.000 y 12.000 BTU.",
    "DATO_MODELO": "OLACI09-220MID26",
-   "DATO_ANCHO_INTERIOR": "72,3",
    "DATO_CAPACIDAD_W": "2.638 W",
    "FAQ_2_PREGUNTA": "¿Necesito una toma de 220V?",
    "DATO_BTU": "9.000",
@@ -146,7 +127,6 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 9.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "109,0",
    "FAQ_2_RESPUESTA": "Sí, este modelo funciona a 220V. Si en tu casa solo tienes 110V, en la línea Clase D las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_MEDIDAS_INTERIOR": "72,3 × 19,9 × 28,6 cm",
    "DATO_VOLTAJE": "220V"
   }
  },
@@ -155,11 +135,8 @@
   "t": "Inverter Clase D · 12.000 BTU 110V — SKU 2346290",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "66,8 × 25,2 × 46,9 cm",
    "HERO_ETIQUETA_2": "Funciona a 110V",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 110V. Verifica el voltaje de tu toma antes de comprar; la línea también tiene versiones a 220V.",
    "DATO_MODELO": "OLACI12-110MID26",
-   "DATO_ANCHO_INTERIOR": "72,3",
    "DATO_CAPACIDAD_W": "3.517 W",
    "FAQ_2_PREGUNTA": "¿Tengo que cambiar mi instalación a 220V?",
    "DATO_BTU": "12.000",
@@ -168,7 +145,6 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 12.000 BTU · 110V",
    "DATO_CONSUMO_KWH_MES": "146,0",
    "FAQ_2_RESPUESTA": "No. Este modelo funciona a 110V. En la línea Clase D, las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_MEDIDAS_INTERIOR": "72,3 × 19,9 × 28,6 cm",
    "DATO_VOLTAJE": "110V"
   }
  },
@@ -177,11 +153,8 @@
   "t": "Inverter Clase D · 12.000 BTU 220V — SKU 2346291",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "72,0 × 27,0 × 49,5 cm",
    "HERO_ETIQUETA_2": "Funciona a 220V",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 220V. Verifica el voltaje de tu toma antes de comprar; la línea también tiene versiones a 110V de 9.000 y 12.000 BTU.",
    "DATO_MODELO": "OLACI12-220MID26",
-   "DATO_ANCHO_INTERIOR": "72,3",
    "DATO_CAPACIDAD_W": "3.400 W",
    "FAQ_2_PREGUNTA": "¿Necesito una toma de 220V?",
    "DATO_BTU": "12.000",
@@ -190,7 +163,6 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 12.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "150,0",
    "FAQ_2_RESPUESTA": "Sí, este modelo funciona a 220V. Si en tu casa solo tienes 110V, en la línea Clase D las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_MEDIDAS_INTERIOR": "72,3 × 19,9 × 28,6 cm",
    "DATO_VOLTAJE": "220V"
   }
  },
@@ -199,11 +171,8 @@
   "t": "Inverter Clase D · 18.000 BTU 220V — SKU 2346295",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "76,5 × 30,3 × 55,5 cm",
    "HERO_ETIQUETA_2": "Funciona a 220V",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 220V. Verifica el voltaje de tu toma antes de comprar; la línea también tiene versiones a 110V de 9.000 y 12.000 BTU.",
    "DATO_MODELO": "OLACI18-220MID26",
-   "DATO_ANCHO_INTERIOR": "97,5",
    "DATO_CAPACIDAD_W": "5.275 W",
    "FAQ_2_PREGUNTA": "¿Necesito una toma de 220V?",
    "DATO_BTU": "18.000",
@@ -212,7 +181,6 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 18.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "222,0",
    "FAQ_2_RESPUESTA": "Sí, este modelo funciona a 220V. Si en tu casa solo tienes 110V, en la línea Clase D las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_MEDIDAS_INTERIOR": "97,5 × 21,8 × 30,8 cm",
    "DATO_VOLTAJE": "220V"
   }
  },
@@ -221,11 +189,8 @@
   "t": "Inverter Clase D · 24.000 BTU 220V — SKU 2346297",
   "p": [],
   "v": {
-   "DATO_MEDIDAS_EXTERIOR": "80,5 × 33,0 × 55,4 cm",
    "HERO_ETIQUETA_2": "Funciona a 220V",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 220V. Verifica el voltaje de tu toma antes de comprar; la línea también tiene versiones a 110V de 9.000 y 12.000 BTU.",
    "DATO_MODELO": "OLACI24-220MID26",
-   "DATO_ANCHO_INTERIOR": "105,5",
    "DATO_CAPACIDAD_W": "6.741 W",
    "FAQ_2_PREGUNTA": "¿Necesito una toma de 220V?",
    "DATO_BTU": "24.000",
@@ -234,7 +199,6 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 24.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "297,0",
    "FAQ_2_RESPUESTA": "Sí, este modelo funciona a 220V. Si en tu casa solo tienes 110V, en la línea Clase D las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_MEDIDAS_INTERIOR": "105,5 × 23,1 × 33,0 cm",
    "DATO_VOLTAJE": "220V"
   }
  },
@@ -249,17 +213,13 @@
   ],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 110V",
-   "DATO_MEDIDAS_EXTERIOR": "72,0 × 27,0 × 49,5 cm",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 110V. Verifica el voltaje de tu toma; de 12.000 a 24.000 BTU hay versión a 220V.",
    "DATO_MODELO": "OLACB09-110MGP",
-   "DATO_ANCHO_INTERIOR": "81,3",
    "DATO_BTU": "9.000",
    "DATO_NOMBRE_PRODUCTO": "Olimpo Convencional 9.000 BTU · 110V · Clase D",
    "DATO_EFICIENCIA": "3,10 W/W",
    "DATO_NOMBRE_CORTO": "Convencional 9.000 BTU · 110V",
    "DATO_CONSUMO_KWH_MES": "150,0",
    "FAQ_2_RESPUESTA": "Sí. Este modelo funciona a 110V y se conecta a la red eléctrica residencial estándar, con su respectivo breaker independiente. En esta línea, las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_MEDIDAS_INTERIOR": "81,3 × 20,1 × 28,9 cm",
    "DATO_VOLTAJE": "110V"
   }
  },
@@ -269,10 +229,7 @@
   "p": [],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 110V",
-   "DATO_MEDIDAS_EXTERIOR": "72,0 × 27,0 × 49,5 cm",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 110V. Verifica el voltaje de tu toma; de 12.000 a 24.000 BTU hay versión a 220V.",
    "DATO_MODELO": "OLACB12-110MGP",
-   "DATO_ANCHO_INTERIOR": "81,3",
    "DATO_CAPACIDAD_W": "3.517 W",
    "DATO_BTU": "12.000",
    "DATO_NOMBRE_PRODUCTO": "Olimpo Convencional 12.000 BTU · 110V · Clase D",
@@ -280,7 +237,6 @@
    "DATO_NOMBRE_CORTO": "Convencional 12.000 BTU · 110V",
    "DATO_CONSUMO_KWH_MES": "150,0",
    "FAQ_2_RESPUESTA": "Sí. Este modelo funciona a 110V y se conecta a la red eléctrica residencial estándar, con su respectivo breaker independiente. En esta línea, las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_MEDIDAS_INTERIOR": "81,3 × 20,1 × 28,9 cm",
    "DATO_VOLTAJE": "110V"
   }
  },
@@ -290,10 +246,7 @@
   "p": [],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 220V",
-   "DATO_MEDIDAS_EXTERIOR": "72,0 × 27,0 × 49,5 cm",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 220V. Verifica el voltaje de tu toma; en 9.000 y 12.000 BTU hay versión a 110V.",
    "DATO_MODELO": "OLACB12-220MGP",
-   "DATO_ANCHO_INTERIOR": "81,3",
    "DATO_CAPACIDAD_W": "3.517 W",
    "DATO_BTU": "12.000",
    "DATO_NOMBRE_PRODUCTO": "Olimpo Convencional 12.000 BTU · 220V · Clase D",
@@ -301,7 +254,6 @@
    "DATO_NOMBRE_CORTO": "Convencional 12.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "155,0",
    "FAQ_2_RESPUESTA": "No, este modelo es 220V. Si tu instalación es de 110V, en esta línea las referencias de 9.000 y 12.000 BTU tienen versión a 110V, listas para la red residencial estándar con su breaker independiente.",
-   "DATO_MEDIDAS_INTERIOR": "81,3 × 20,1 × 28,9 cm",
    "DATO_VOLTAJE": "220V"
   }
  },
@@ -311,10 +263,7 @@
   "p": [],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 220V",
-   "DATO_MEDIDAS_EXTERIOR": "76,5 × 30,3 × 55,5 cm",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 220V. Verifica el voltaje de tu toma; en 9.000 y 12.000 BTU hay versión a 110V.",
    "DATO_MODELO": "OLACB18-220MGP",
-   "DATO_ANCHO_INTERIOR": "97,5",
    "DATO_CAPACIDAD_W": "5.275 W",
    "DATO_BTU": "18.000",
    "DATO_NOMBRE_PRODUCTO": "Olimpo Convencional 18.000 BTU · 220V · Clase D",
@@ -322,7 +271,6 @@
    "DATO_NOMBRE_CORTO": "Convencional 18.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "218,0",
    "FAQ_2_RESPUESTA": "No, este modelo es 220V. Si tu instalación es de 110V, en esta línea las referencias de 9.000 y 12.000 BTU tienen versión a 110V, listas para la red residencial estándar con su breaker independiente.",
-   "DATO_MEDIDAS_INTERIOR": "97,5 × 21,8 × 30,8 cm",
    "DATO_VOLTAJE": "220V"
   }
  },
@@ -332,10 +280,7 @@
   "p": [],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 220V",
-   "DATO_MEDIDAS_EXTERIOR": "89,0 × 34,2 × 67,3 cm",
-   "ANTES_VOLTAJE_TEXTO": "Este modelo funciona a 220V. Verifica el voltaje de tu toma; en 9.000 y 12.000 BTU hay versión a 110V.",
    "DATO_MODELO": "OLACB24-220MGP",
-   "DATO_ANCHO_INTERIOR": "105,5",
    "DATO_CAPACIDAD_W": "7.063 W",
    "DATO_BTU": "24.000",
    "DATO_NOMBRE_PRODUCTO": "Olimpo Convencional 24.000 BTU · 220V · Clase D",
@@ -343,7 +288,6 @@
    "DATO_NOMBRE_CORTO": "Convencional 24.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "296,0",
    "FAQ_2_RESPUESTA": "No, este modelo es 220V. Si tu instalación es de 110V, en esta línea las referencias de 9.000 y 12.000 BTU tienen versión a 110V, listas para la red residencial estándar con su breaker independiente.",
-   "DATO_MEDIDAS_INTERIOR": "105,5 × 23,1 × 33,0 cm",
    "DATO_VOLTAJE": "220V"
   }
  },
