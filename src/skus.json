@@ -15,7 +15,8 @@
    "DATO_EFICIENCIA": "3,90 W/W",
    "DATO_NOMBRE_CORTO": "NEOX Inverter 12.000 BTU · 220V",
    "IMG_PRODUCTO": "@B@8f2b8150-a66c-429a-a217-3cf0a16ad124___688926fe7fef44853f1f7d091c81e5e4.webp",
-   "DATO_CONSUMO_KWH_MES": "120,0"
+   "DATO_CONSUMO_KWH_MES": "120,0",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524576-900-900"
   }
  },
  "2346288": {
@@ -34,7 +35,8 @@
    "DATO_EFICIENCIA": "3,85 W/W",
    "DATO_NOMBRE_CORTO": "NEOX Inverter 18.000 BTU · 220V",
    "IMG_PRODUCTO": "@B@8f2b8150-a66c-429a-a217-3cf0a16ad124___688926fe7fef44853f1f7d091c81e5e4.webp",
-   "DATO_CONSUMO_KWH_MES": "181,0"
+   "DATO_CONSUMO_KWH_MES": "181,0",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524587-900-900"
   }
  },
  "2346292": {
@@ -53,7 +55,8 @@
    "DATO_EFICIENCIA": "3,77 W/W",
    "DATO_NOMBRE_CORTO": "NEOX Inverter 12.000 BTU · 220V",
    "IMG_PRODUCTO": "@B@8f5113d9-d530-42d2-8f89-ea98b44d2370___6eb84d3e1c65c8c8b4d86ddc7565c69d.webp",
-   "DATO_CONSUMO_KWH_MES": "124,0"
+   "DATO_CONSUMO_KWH_MES": "124,0",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524608-900-900"
   }
  },
  "2346293": {
@@ -72,7 +75,8 @@
    "DATO_EFICIENCIA": "3,77 W/W",
    "DATO_NOMBRE_CORTO": "NEOX Inverter 18.000 BTU · 220V",
    "IMG_PRODUCTO": "@B@8f5113d9-d530-42d2-8f89-ea98b44d2370___6eb84d3e1c65c8c8b4d86ddc7565c69d.webp",
-   "DATO_CONSUMO_KWH_MES": "190,0"
+   "DATO_CONSUMO_KWH_MES": "190,0",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524614-900-900"
   }
  },
  "2346294": {
@@ -91,7 +95,8 @@
    "DATO_EFICIENCIA": "3,77 W/W",
    "DATO_NOMBRE_CORTO": "NEOX Inverter 24.000 BTU · 220V",
    "IMG_PRODUCTO": "@B@8f5113d9-d530-42d2-8f89-ea98b44d2370___6eb84d3e1c65c8c8b4d86ddc7565c69d.webp",
-   "DATO_CONSUMO_KWH_MES": "226,0"
+   "DATO_CONSUMO_KWH_MES": "226,0",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524620-900-900"
   }
  },
  "2346287": {
@@ -109,7 +114,8 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 9.000 BTU · 110V",
    "DATO_CONSUMO_KWH_MES": "129,0",
    "FAQ_2_RESPUESTA": "No. Este modelo funciona a 110V. En la línea Clase D, las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_VOLTAJE": "110V"
+   "DATO_VOLTAJE": "110V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524582-900-900"
   }
  },
  "2346289": {
@@ -127,7 +133,8 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 9.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "109,0",
    "FAQ_2_RESPUESTA": "Sí, este modelo funciona a 220V. Si en tu casa solo tienes 110V, en la línea Clase D las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_VOLTAJE": "220V"
+   "DATO_VOLTAJE": "220V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524592-900-900"
   }
  },
  "2346290": {
@@ -145,7 +152,8 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 12.000 BTU · 110V",
    "DATO_CONSUMO_KWH_MES": "146,0",
    "FAQ_2_RESPUESTA": "No. Este modelo funciona a 110V. En la línea Clase D, las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_VOLTAJE": "110V"
+   "DATO_VOLTAJE": "110V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524597-900-900"
   }
  },
  "2346291": {
@@ -163,7 +171,8 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 12.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "150,0",
    "FAQ_2_RESPUESTA": "Sí, este modelo funciona a 220V. Si en tu casa solo tienes 110V, en la línea Clase D las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_VOLTAJE": "220V"
+   "DATO_VOLTAJE": "220V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524602-900-900"
   }
  },
  "2346295": {
@@ -181,7 +190,8 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 18.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "222,0",
    "FAQ_2_RESPUESTA": "Sí, este modelo funciona a 220V. Si en tu casa solo tienes 110V, en la línea Clase D las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_VOLTAJE": "220V"
+   "DATO_VOLTAJE": "220V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524625-900-900"
   }
  },
  "2346297": {
@@ -199,7 +209,8 @@
    "DATO_NOMBRE_CORTO": "NEOX Inverter 24.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "297,0",
    "FAQ_2_RESPUESTA": "Sí, este modelo funciona a 220V. Si en tu casa solo tienes 110V, en la línea Clase D las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_VOLTAJE": "220V"
+   "DATO_VOLTAJE": "220V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2524630-900-900"
   }
  },
  "2346300": {
@@ -220,7 +231,8 @@
    "DATO_NOMBRE_CORTO": "Convencional 9.000 BTU · 110V",
    "DATO_CONSUMO_KWH_MES": "150,0",
    "FAQ_2_RESPUESTA": "Sí. Este modelo funciona a 110V y se conecta a la red eléctrica residencial estándar, con su respectivo breaker independiente. En esta línea, las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_VOLTAJE": "110V"
+   "DATO_VOLTAJE": "110V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2451528-900-900"
   }
  },
  "2346298": {
@@ -237,7 +249,8 @@
    "DATO_NOMBRE_CORTO": "Convencional 12.000 BTU · 110V",
    "DATO_CONSUMO_KWH_MES": "150,0",
    "FAQ_2_RESPUESTA": "Sí. Este modelo funciona a 110V y se conecta a la red eléctrica residencial estándar, con su respectivo breaker independiente. En esta línea, las referencias de 9.000 y 12.000 BTU vienen a 110V.",
-   "DATO_VOLTAJE": "110V"
+   "DATO_VOLTAJE": "110V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2451532-900-900"
   }
  },
  "2346301": {
@@ -254,7 +267,8 @@
    "DATO_NOMBRE_CORTO": "Convencional 12.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "155,0",
    "FAQ_2_RESPUESTA": "No, este modelo es 220V. Si tu instalación es de 110V, en esta línea las referencias de 9.000 y 12.000 BTU tienen versión a 110V, listas para la red residencial estándar con su breaker independiente.",
-   "DATO_VOLTAJE": "220V"
+   "DATO_VOLTAJE": "220V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2451536-900-900"
   }
  },
  "2346302": {
@@ -271,7 +285,8 @@
    "DATO_NOMBRE_CORTO": "Convencional 18.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "218,0",
    "FAQ_2_RESPUESTA": "No, este modelo es 220V. Si tu instalación es de 110V, en esta línea las referencias de 9.000 y 12.000 BTU tienen versión a 110V, listas para la red residencial estándar con su breaker independiente.",
-   "DATO_VOLTAJE": "220V"
+   "DATO_VOLTAJE": "220V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2451540-900-900"
   }
  },
  "2346299": {
@@ -288,7 +303,8 @@
    "DATO_NOMBRE_CORTO": "Convencional 24.000 BTU · 220V",
    "DATO_CONSUMO_KWH_MES": "296,0",
    "FAQ_2_RESPUESTA": "No, este modelo es 220V. Si tu instalación es de 110V, en esta línea las referencias de 9.000 y 12.000 BTU tienen versión a 110V, listas para la red residencial estándar con su breaker independiente.",
-   "DATO_VOLTAJE": "220V"
+   "DATO_VOLTAJE": "220V",
+   "IMG_CONTROL": "https://olimpica.vtexassets.com/arquivos/ids/2451544-900-900"
   }
  },
  "2345128": {
@@ -324,7 +340,7 @@
     "<li class=\"nebula-closing-fact\">Portátil</li>"
    ],
    [
-    "<img class=\"nebula-control-image\" src=\"{{IMG_CONTROL}}\" alt=\"Control remoto Olimpo\"",
+    "<img class=\"nebula-control-image nebula-control-photo\" src=\"{{IMG_CONTROL}}\" alt=\"Control remoto de este modelo Olimpo\"",
     "<img class=\"nebula-control-image\" src=\"{{IMG_CONTROL}}\" alt=\"Aire portátil Olimpo\""
    ],
    [
