@@ -1,0 +1,47 @@
+{
+ "_nota": "Banda de características para todas las referencias (diapositiva Seguridad/Comodidad del PDF OLIMPO NEOX Lanzamiento V1-NOV5-2026)",
+ "grupos": [
+  {
+   "grupo": "Seguridad",
+   "tono": "azul",
+   "items": [
+    {
+     "icono": "proteccion-energia",
+     "titulo": "Protección de energía",
+     "texto": "Extra protección contra cambios de voltaje."
+    },
+    {
+     "icono": "ultra-uv",
+     "titulo": "Protección Ultra-UV",
+     "texto": "Hasta 4X de duración en la tarjeta electrónica, minimizando la corrosión."
+    },
+    {
+     "icono": "libre-oxigeno",
+     "titulo": "Libre de oxígeno",
+     "texto": "Cobre de alta pureza que cuida tu aire desde adentro."
+    }
+   ]
+  },
+  {
+   "grupo": "Comodidad",
+   "tono": "turquesa",
+   "items": [
+    {
+     "icono": "control-app",
+     "titulo": "Control App",
+     "texto": "Para usar y programar tu aire desde donde estés."
+    },
+    {
+     "icono": "autolimpieza",
+     "titulo": "Autolimpieza",
+     "texto": "Un sistema que facilita su cuidado y te ahorra tiempo."
+    },
+    {
+     "icono": "inteligencia-artificial",
+     "titulo": "Inteligencia artificial",
+     "texto": "Aprende con el uso y reduce el consumo de energía hasta un 40%."
+    }
+   ]
+  }
+ ]
+}

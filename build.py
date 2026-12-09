@@ -5,7 +5,8 @@
   src/plantilla.html   plantilla con marcadores {{CLAVE}}
   src/lineas.json      valores por línea (A, D, CONV, PORT)
   src/skus.json        valores y ajustes por SKU
-  src/bloques/*.html   bloques que cambian según la línea
+  src/beneficios.json  banda de 6 características (todas las referencias)
+  src/bloques/*.html   bloques reutilizables (sello, banda, íconos)
   src/shell.html       página de vista previa (selector de referencias)
 
 Uso: python3 build.py            -> escribe index.html
@@ -43,12 +44,27 @@ def bloques_por_linea(base):
     return out
 
 
+def banda_beneficios():
+    """Banda de 6 características (Seguridad / Comodidad), igual para todas las referencias."""
+    grupos = json.loads((SRC / "beneficios.json").read_text(encoding="utf-8"))["grupos"]
+    item_tpl, grupo_tpl = bloque("beneficio-item.html"), bloque("beneficios-grupo.html")
+    html_grupos = ""
+    for g in grupos:
+        items = "".join(llenar(item_tpl, {
+            "ICONO": bloque(f"iconos/{it['icono']}.svg").strip(),
+            "TITULO": html.escape(it["titulo"], quote=False),
+            "TEXTO": html.escape(it["texto"], quote=False)}) for it in g["items"])
+        html_grupos += llenar(grupo_tpl, {"GRUPO": html.escape(g["grupo"], quote=False),
+                                          "GRUPO_TONO": g["tono"], "ITEMS": items})
+    return llenar(bloque("beneficios-agrupados.html"), {"GRUPOS": html_grupos}).rstrip("\n")
+
+
 def armar_datos():
     base = json.loads((SRC / "lineas.json").read_text(encoding="utf-8"))
     skus = json.loads((SRC / "skus.json").read_text(encoding="utf-8"))
     return {
         "css": (SRC / "estilos.css").read_text(encoding="utf-8"),
-        "tpl": (SRC / "plantilla.html").read_text(encoding="utf-8"),
+        "tpl": (SRC / "plantilla.html").read_text(encoding="utf-8").replace("{{BLOQUE_BENEFICIOS}}", banda_beneficios()),
         "base": bloques_por_linea(base),
         "skus": skus,
     }
