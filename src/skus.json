@@ -216,12 +216,7 @@
  "2346300": {
   "l": "CONV",
   "t": "Convencional Clase D · 9.000 BTU 110V — SKU 2346300",
-  "p": [
-   [
-    "<dd class=\"nebula-spec-value\">{{DATO_BTU}} BTU · {{DATO_CAPACIDAD_W}}</dd>",
-    "<dd class=\"nebula-spec-value\">{{DATO_BTU}} BTU</dd>"
-   ]
-  ],
+  "p": [],
   "v": {
    "HERO_ETIQUETA_3": "Funciona a 110V",
    "DATO_MODELO": "OLACB09-110MGP",
@@ -322,10 +317,6 @@
    [
     "<span class=\"nebula-hud-label\">Eficiencia</span><b class=\"nebula-hud-value\">{{DATO_EFICIENCIA}}</b>",
     "<span class=\"nebula-hud-label\">Ideal para</span><b class=\"nebula-hud-value\">12 a 18 m²</b>"
-   ],
-   [
-    "<dd class=\"nebula-spec-value\">{{DATO_BTU}} BTU · {{DATO_CAPACIDAD_W}}</dd>",
-    "<dd class=\"nebula-spec-value\">{{DATO_BTU}} BTU</dd>"
    ],
    [
     "<dt class=\"nebula-spec-label\">Tecnología</dt>",
