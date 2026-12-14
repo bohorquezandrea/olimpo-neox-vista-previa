@@ -34,7 +34,8 @@
 /* Foto real del control de cada SKU (recorte vertical sobre el fondo blanco de la foto) */
 .nebula-control-photo{aspect-ratio:1/3.9; object-fit:cover; object-position:50% 50%; border-radius:12px}
 /* «Imagen referencia» debajo del control */
-.nebula-control-figure{display:none; justify-self:center; margin:0; text-align:center}
+.nebula-control-figure{display:none; width:100%; margin:0; text-align:center}
+.nebula-control-figure .nebula-control-image{margin-left:auto; margin-right:auto}
 .nebula-control-caption{margin-top:18px; font-size:12px; line-height:1.3; letter-spacing:.04em; color:var(--n-dim)}
 @media (min-width: 768px){.nebula-control-figure{display:block}}
 /* Escenario con el aire real de cada SKU (momentos de uso y tecnología Inverter) */
